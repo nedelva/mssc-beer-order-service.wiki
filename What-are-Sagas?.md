@@ -1,6 +1,6 @@
 
 
-A **saga** , or **saga interaction pattern**, is a long-running transaction. The term was coined by Garcia-Molina, Hector; Salem, Kenneth (7 January 1987) in their paper ["SAGAS"](ftp://ftp.cs.princeton.edu/reports/1987/070.pdf) (PDF). published by the Department of Computer Science Princeton University.
+A **saga** , or **saga interaction pattern**, is a long-running transaction. The term was coined by Garcia-Molina, Hector; Salem, Kenneth (7 January 1987) in their paper ["SAGAS"](https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf) (PDF). published by the Department of Computer Science Princeton University.
 
 Although the original paper focuses on long-running-transactions within a single database, we are shifting the focus on distributed architectures and use this interaction pattern with microservices.
 
