@@ -1,4 +1,4 @@
-# What are Sagas? 
+
 
 A **saga** , or **saga interaction pattern**, is a long-running transaction. The term was coined by Garcia-Molina, Hector; Salem, Kenneth (7 January 1987) in their paper ["SAGAS"](ftp://ftp.cs.princeton.edu/reports/1987/070.pdf) (PDF). published by the Department of Computer Science Princeton University.
 
